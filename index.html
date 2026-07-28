@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Website Masterclass | Aify Digital Tech</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                            900: '#312e81',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- NAVIGATION -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 font-bold text-xl sm:text-2xl tracking-tight text-white">
+                <span class="bg-gradient-to-r from-brand-500 to-cyan-400 bg-clip-text text-transparent">Aify Digital Tech</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#curriculum" class="hover:text-white transition-colors">What You'll Learn</a>
+                <a href="#audience" class="hover:text-white transition-colors">Who It's For</a>
+                <a href="#faq" class="hover:text-white transition-colors">FAQ</a>
+            </nav>
+
+            <div class="hidden md:block">
+                <a href="#register" class="bg-gradient-to-r from-brand-600 to-cyan-500 hover:from-brand-500 hover:to-cyan-400 text-white font-semibold px-5 py-2.5 rounded-xl shadow-lg shadow-brand-500/20 transition-all hover:scale-[1.02]">
+                    Reserve Your Seat
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-btn" class="md:hidden text-slate-300 hover:text-white focus:outline-none">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Nav -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="#about" class="block text-slate-300 hover:text-white py-2">About</a>
+            <a href="#curriculum" class="block text-slate-300 hover:text-white py-2">What You'll Learn</a>
+            <a href="#audience" class="block text-slate-300 hover:text-white py-2">Who It's For</a>
+            <a href="#faq" class="block text-slate-300 hover:text-white py-2">FAQ</a>
+            <a href="#register" class="block w-full text-center bg-brand-600 text-white font-semibold py-3 rounded-xl">Reserve Your Seat</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-12 pb-20 md:pt-20 md:pb-32 overflow-hidden">
+        <!-- Glow accents -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-600/20 blur-[120px] rounded-full -z-10 pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-slate-700/80 text-brand-100 text-xs sm:text-sm font-medium mb-6">
+                <span class="flex h-2 w-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                Live Masterclass by Aify Digital Tech
+            </div>
+
+            <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-[1.15] mb-6">
+                Unlock the Power of Artificial Intelligence to <span class="bg-gradient-to-r from-brand-500 via-cyan-400 to-indigo-300 bg-clip-text text-transparent">Scale Your Work & Business</span>
+            </h1>
+
+            <p class="text-lg sm:text-xl text-slate-400 max-w-3xl mx-auto mb-10 leading-relaxed">
+                Stop watching AI pass you by. Learn practical, high-impact AI tools, prompt engineering tactics, and workflow automation strategies in this interactive masterclass.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
+                <a href="#register" class="w-full sm:w-auto bg-gradient-to-r from-brand-600 to-cyan-500 hover:from-brand-500 hover:to-cyan-400 text-white font-bold text-lg px-8 py-4 rounded-xl shadow-xl shadow-brand-500/25 transition-all hover:scale-[1.02]">
+                    Claim Your Spot Now – It’s Free
+                </a>
+            </div>
+
+            <p class="text-sm text-slate-500 flex items-center justify-center gap-2">
+                <i class="fa-solid fa-bolt text-yellow-400"></i> Limited seats available. Includes downloadable cheat sheets and templates.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROBLEM & SOLUTION SECTION -->
+    <section id="about" class="py-16 bg-slate-900/50 border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                
+                <!-- Problem -->
+                <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl">
+                    <h2 class="text-2xl font-bold text-white mb-4">
+                        Feeling overwhelmed by the fast pace of AI?
+                    </h2>
+                    <p class="text-slate-400 mb-6">
+                        You know AI can save you time and boost your output, but you might be struggling with:
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                            <span class="text-slate-300">Spending hours trying to get useful answers from ChatGPT or Claude.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                            <span class="text-slate-300">Feeling paralyzed by hundreds of new AI tools launching every single week.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                            <span class="text-slate-300">Knowing AI is the future, but not knowing where to start without coding skills.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Solution -->
+                <div>
+                    <span class="text-brand-500 text-sm font-semibold tracking-wider uppercase">The Solution</span>
+                    <h2 class="text-3xl font-extrabold text-white mt-2 mb-6">
+                        You don’t need to be a developer to master AI.
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed mb-6">
+                        In this masterclass, <strong class="text-white">Aify Digital Tech</strong> breaks down complex AI concepts into practical, step-by-step systems you can apply immediately to your job, business, or freelance career.
+                    </p>
+                    <a href="#register" class="inline-flex items-center gap-2 text-cyan-400 font-semibold hover:text-cyan-300">
+                        Join the Masterclass <i class="fa-solid fa-arrow-right text-sm"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CURRICULUM SECTION -->
+    <section id="curriculum" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-500 text-sm font-semibold tracking-wider uppercase">Curriculum</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">What You Will Learn</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Module 1 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-brand-500/50 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 flex items-center justify-center text-xl font-bold mb-5">
+                        01
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">COMPLETE AI TRAINING</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Master the exact frameworks to get precise, high-quality results from AI models on the very first try.
+                    </p>
+                </div>
+
+                <!-- Module 2 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-brand-500/50 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xl font-bold mb-5">
+                        02
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Essential AI Tools for building websites</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Discover the best tools for content creation,design and etc.
+                    </p>
+                </div>
+
+                <!-- Module 3 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-brand-500/50 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-xl font-bold mb-5">
+                        03
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Database management </h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Learn Database management,instant deployment Cpanel & Domain</p>
+                </div>
+
+                <!-- Module 4 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-brand-500/50 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl font-bold mb-5">
+                        04
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Monetizing & Scaling</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Uncover practical ways to leverage AI to grow your income, launch new offerings, or optimize business operations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHO IT'S FOR -->
+    <section id="audience" class="py-20 bg-slate-900/50 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Who This Masterclass Is For</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 bg-slate-900 rounded-xl border border-slate-800">
+                    <i class="fa-solid fa-briefcase text-2xl text-brand-500 mb-4"></i>
+                    <h3 class="text-lg font-bold text-white mb-2">Professionals & Marketers</h3>
+                    <p class="text-slate-400 text-sm">Boost your daily productivity and stay competitive in your industry.</p>
+                </div>
+
+                <div class="p-6 bg-slate-900 rounded-xl border border-slate-800">
+                    <i class="fa-solid fa-chart-line text-2xl text-cyan-400 mb-4"></i>
+                    <h3 class="text-lg font-bold text-white mb-2">Entrepreneurs & Owners</h3>
+                    <p class="text-slate-400 text-sm">Automate repetitive business operations and significantly cut overhead costs.</p>
+                </div>
+
+                <div class="p-6 bg-slate-900 rounded-xl border border-slate-800">
+                    <i class="fa-solid fa-pen-nib text-2xl text-indigo-400 mb-4"></i>
+                    <h3 class="text-lg font-bold text-white mb-2">Creators & Freelancers</h3>
+                    <p class="text-slate-400 text-sm">Speed up content creation and deliver higher-quality work to your clients.</p>
+                </div>
+
+                <div class="p-6 bg-slate-900 rounded-xl border border-slate-800">
+                    <i class="fa-solid fa-seedling text-2xl text-emerald-400 mb-4"></i>
+                    <h3 class="text-lg font-bold text-white mb-2">Beginners</h3>
+                    <p class="text-slate-400 text-sm">Zero coding background required—a guided, accessible introduction to AI.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOST & TESTIMONIAL SECTION -->
+    <section class="py-20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-slate-900 to-slate-950 border border-slate-800 rounded-3xl p-8 sm:p-12">
+                <div class="grid md:grid-cols-2 gap-8 items-center mb-12">
+                    <div>
+                        <span class="text-brand-500 text-sm font-semibold tracking-wider uppercase">Meet Your Host</span>
+                        <h2 class="text-3xl font-extrabold text-white mt-2 mb-4">Aify Digital Tech</h2>
+                        <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                            At Aify Digital Tech, we bridge the gap between cutting-edge technology and everyday application. Our mission is to empower individuals and businesses with actionable digital skills that drive real-world results.
+                        </p>
+                    </div>
+                    <!-- Testimonial card -->
+                    <div class="bg-slate-950 border border-slate-800 p-6 rounded-2xl relative">
+                        <i class="fa-solid fa-quote-left text-3xl text-brand-500/20 absolute top-4 left-4"></i>
+                        <p class="text-slate-300 italic mb-4 relative z-10 text-sm sm:text-base">
+                            "The prompting frameworks alone saved me hours on my very first project. Aify Digital Tech makes AI completely approachable."
+                        </p>
+                        <div class="text-xs font-semibold text-white">— Past Attendee</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REGISTRATION FORM SECTION -->
+    <section id="register" class="py-20 bg-slate-900/80 border-t border-slate-800 relative">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-3">Ready to Master AI?</h2>
+                    <p class="text-slate-400 text-sm sm:text-base">
+                        Don't let the future of work leave you behind. Join us live and start leveraging AI to work smarter, not harder.
+                    </p>
+                </div>
+
+                <!-- Registration Form -->
+                <form id="registration-form" class="space-y-5">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-slate-300 mb-1.5">Full Name</label>
+                        <input type="text" id="name" required placeholder="John Doe" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors">
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-slate-300 mb-1.5">Email Address</label>
+                        <input type="email" id="email" required placeholder="john@example.com" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors">
+                    </div>
+
+                    <button type="submit" class="w-full bg-gradient-to-r from-brand-600 to-cyan-500 hover:from-brand-500 hover:to-cyan-400 text-white font-bold text-lg py-4 rounded-xl shadow-xl shadow-brand-500/20 transition-all hover:scale-[1.01]">
+                        Secure My Masterclass Seat
+                    </button>
+                </form>
+
+                <!-- Success Message -->
+                <div id="success-message" class="hidden text-center py-8">
+                    <div class="w-16 h-16 bg-emerald-500/10 text-emerald-400 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">You're Registered!</h3>
+                    <p class="text-slate-400">We have sent a confirmation email with all access details. See you at the masterclass!</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-slate-800 bg-slate-950 text-slate-500 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                &copy; <span id="year"></span> Aify Digital Tech. All rights reserved.
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-slate-300 transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-slate-300 transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Set dynamic copyright year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Form Submission Handling
+        const form = document.getElementById('registration-form');
+        const successMessage = document.getElementById('success-message');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Collect form data
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+
+            // Here you can send the data to your backend or integration (e.g., Mailchimp, ConvertKit)
+            console.log("Registration details:", { name, email });
+
+            // Show success message
+            form.classList.add('hidden');
+            successMessage.classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
